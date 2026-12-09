@@ -11,7 +11,7 @@
     try { localStorage.setItem("lang", lang); } catch (e) {}
     var btn = document.querySelector(".lang-toggle");
     if (btn) {
-      btn.textContent = lang === "pt" ? "EN" : "PT";
+      btn.textContent = lang === "pt" ? "EN" : "PT-BR";
       btn.setAttribute("aria-label", lang === "pt" ? "Switch to English" : "Mudar para português");
     }
     var search = document.getElementById("pub-search");
