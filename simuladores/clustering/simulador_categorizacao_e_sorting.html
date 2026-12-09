@@ -547,7 +547,7 @@ function applyText() {
   document.getElementById("howText").innerHTML = T.how;
   document.getElementById("t_eyebrow").textContent = T.eyebrow; document.getElementById("t_auth").textContent = T.auth; document.getElementById("t_lab").textContent = T.lab; document.querySelectorAll(".labName").forEach(e => { e.textContent = T.lab.replace(/^LIDDEC · /, ""); }); document.getElementById("t_lic").innerHTML = T.lic; ["citeArtH","citeArt","citeSimH","citeSim"].forEach(k => { document.getElementById("t_"+k).innerHTML = T[k]; });
   document.getElementById("t_ccSub").textContent = T.ccSub; document.getElementById("ccBadge").title = T.ccTip;
-  document.getElementById("lang").textContent = lang === "pt" ? "EN" : "PT";
+  document.getElementById("lang").textContent = lang === "pt" ? "EN" : "PT-BR";
   render();
 }
 
