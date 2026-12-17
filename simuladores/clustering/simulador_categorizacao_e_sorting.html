@@ -243,7 +243,7 @@ const TXT = {
     th_sortB: ["Posição", "Grupo", "n", "Distância ao ideal (100, 100)"],
     th_sortA: ["Categoria", "Regra", "n"],
     catName: (r, k) => `Categoria ${r + 1}` + (r === 0 ? " (superior)" : r === k - 1 ? " (inferior)" : ""),
-    rule: (r, k) => r === k - 1 ? "demais" : `≥ b${r + 1} nos dois`,
+    rule: (r, k) => r === k - 1 ? "demais" : r === 0 ? "≥ b1 nos dois" : `≥ b${r + 1} e ≤ b${r} nos dois`,
     note: {
       cat: "Troque a semente (Novos centróides): o K-means pode chegar a outra partição, porque tem ótimos locais.",
       sortB: "A ordem dos grupos vem depois do agrupamento. Outra regra de ordenação (pesos diferentes, outra distância, um método multicritério) poderia gerar outra ordem para os mesmos grupos.",
@@ -299,7 +299,7 @@ const TXT = {
     th_sortB: ["Rank", "Group", "n", "Distance to ideal (100, 100)"],
     th_sortA: ["Category", "Rule", "n"],
     catName: (r, k) => `Category ${r + 1}` + (r === 0 ? " (upper)" : r === k - 1 ? " (lower)" : ""),
-    rule: (r, k) => r === k - 1 ? "others" : `≥ b${r + 1} on both`,
+    rule: (r, k) => r === k - 1 ? "others" : r === 0 ? "≥ b1 on both" : `≥ b${r + 1} and ≤ b${r} on both`,
     note: {
       cat: "Change the seed (New centroids): K-means may reach another partition, because it has local optima.",
       sortB: "The order of the groups comes after the clustering. Another ranking rule (different weights, another distance, a multicriteria method) could give another order for the same groups.",
